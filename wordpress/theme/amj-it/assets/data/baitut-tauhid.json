@@ -1,8 +1,8 @@
 {
  "place": "Baitut Tauhid · San Pietro in Casale",
- "updated": "2026-11-24",
+ "updated": "2026-12-27",
  "start": "2026-11-24",
- "end": "2026-12-31",
+ "end": "2027-01-31",
  "periods": [
   {
    "from": "2026-11-24",
@@ -38,8 +38,32 @@
   },
   {
    "from": "2026-12-19",
-   "to": "2026-12-31",
+   "to": "2027-01-15",
    "fajr": "06:30",
+   "zuhr_asr": "13:30",
+   "jumuah": "13:25",
+   "maghrib_isha": "20:00"
+  },
+  {
+   "from": "2027-01-16",
+   "to": "2027-01-22",
+   "fajr": "06:25",
+   "zuhr_asr": "13:30",
+   "jumuah": "13:25",
+   "maghrib_isha": "20:00"
+  },
+  {
+   "from": "2027-01-23",
+   "to": "2027-01-29",
+   "fajr": "06:20",
+   "zuhr_asr": "13:30",
+   "jumuah": "13:25",
+   "maghrib_isha": "20:00"
+  },
+  {
+   "from": "2027-01-30",
+   "to": "2027-01-31",
+   "fajr": "06:15",
    "zuhr_asr": "13:30",
    "jumuah": "13:25",
    "maghrib_isha": "20:00"
@@ -50,25 +74,25 @@
  "image": "orari/orari-baitut-tauhid.png",
  "quote_image": "orari/pensiero-del-mese.png",
  "quote": {
-  "month": "2026-12",
+  "month": "2027-01",
   "title_it": "La preghiera in congregazione",
   "title_ur": "باجماعت نماز کی برکت",
   "items": [
    {
     "kind_it": "Hadith",
     "kind_ur": "حدیث",
-    "ur": "جو مسجد کو صبح شام جاتا ہے، اللہ تعالیٰ اس کے لئے جنت میں اپنی مہمان نوازی کا سامان تیار کرتا ہے۔",
-    "it": "Chi va alla moschea al mattino e alla sera, Allah gli prepara in Paradiso la Sua ospitalità.",
-    "ref_it": "Abu Hurayra (ra) riferisce dal Profeta (sa). Sahih al-Bukhari, Kitab al-Adhan, bab «La virtù di chi va alla moschea al mattino e alla sera», hadith n. 662 (numerazione dell'edizione urdu).",
-    "ref_ur": "صحیح بخاری، کتاب الاذان، حدیث نمبر 662 (روایت حضرت ابوہریرہؓ)"
+    "ur": "ملائکہ تم میں سے ایک کے لئے جب تک کہ وہ اپنی جائے نماز میں ہے، دعائے رحمت کرتے رہتے ہیں۔ بشرطیکہ وہ بے وضو نہ ہوجائے۔ ( کہتے ہیں:) اے اللہ ! اسے معاف کر اے اللہ !اس پر رحم کر۔",
+    "it": "Gli angeli invocano la misericordia su ciascuno di voi finché rimane nel suo luogo di preghiera, purché non perda l'abluzione. Dicono: «O Allah, perdonalo; o Allah, abbi misericordia di lui».",
+    "ref_it": "Abu Hurayra (ra) riferisce che il Messaggero di Allah (sa) disse. Sahih al-Bukhari, Kitab al-Adhan, bab «Chi siede in moschea ad attendere la preghiera e la virtù delle moschee», hadith n. 659 (numerazione dell'edizione urdu).",
+    "ref_ur": "صحیح بخاری، کتاب الاذان، حدیث نمبر 659 (روایت حضرت ابوہریرہؓ)"
    },
    {
     "kind_it": "Il Messia Promesso (as)",
     "kind_ur": "حضرت مسیح موعود علیہ السلام",
-    "ur": "…اس میں یہی غرض ہے کہ وحدت پیدا ہوتی ہے…",
-    "it": "…lo scopo (del maggior merito della preghiera in congregazione) è proprio questo: che nasca l'unità…",
-    "ref_it": "Fatawa Masih-e-Mau'ood, vol. 2, sezione «Il motivo e la realtà del maggior merito della preghiera in congregazione» (n. 183 nell'archivio). Pagina da verificare sul libro stampato.",
-    "ref_ur": "فتاویٰ حضرت مسیح موعودؑ، جلد 2، باجماعت نماز میں زیادہ ثواب کی وجہ و حقیقت"
+    "ur": "…مسجدوں کی اصل زینت عمارتوں کے ساتھ نہیں ہے بلکہ ان نمازیوں کے ساتھ ہوتی ہے جو اخلاص کے ساتھ نماز پڑھتے ہیں…",
+    "it": "…il vero ornamento delle moschee non sta negli edifici, ma nei fedeli che pregano con sincerità…",
+    "ref_it": "Il Messia Promesso (as), a proposito della Jami Masjid di Delhi (da «Anfas-e-Qudsiyya», come riportato in Fatawa Masih-e-Mau'ood, vol. 2, sezione «L'ornamento della moschea», n. 154 nell'archivio). Pagina da verificare sul libro stampato.",
+    "ref_ur": "فتاویٰ حضرت مسیح موعودؑ، جلد 2، مسجد کی زینت (از انفاس قدسیہ)"
    }
   ]
  }
